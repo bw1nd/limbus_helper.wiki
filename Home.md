@@ -1,0 +1,3 @@
+Welcome, Manager.
+
+* Domain information
